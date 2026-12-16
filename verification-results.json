@@ -722,41 +722,6 @@
   },
   {
     "group": "rgr",
-    "action": "17. Избранное: add",
-    "expected": "HTTP 303",
-    "actual": "HTTP 303",
-    "passed": true
-  },
-  {
-    "group": "rgr",
-    "action": "17. Избранное: add",
-    "expected": "HTTP 303",
-    "actual": "HTTP 303",
-    "passed": true
-  },
-  {
-    "group": "rgr",
-    "action": "17. Избранное: remove",
-    "expected": "HTTP 303",
-    "actual": "HTTP 303",
-    "passed": true
-  },
-  {
-    "group": "rgr",
-    "action": "17. Неверный CSRF",
-    "expected": "HTTP 403",
-    "actual": "HTTP 403",
-    "passed": true
-  },
-  {
-    "group": "rgr",
-    "action": "17. Независимый список другого профиля",
-    "expected": "HTTP 200 — В избранном пока нет",
-    "actual": "HTTP 200 — В избранном пока нет",
-    "passed": true
-  },
-  {
-    "group": "rgr",
     "action": "18. Регистрация",
     "expected": "HTTP 303",
     "actual": "HTTP 303",
@@ -795,6 +760,62 @@
     "action": "19. Профиль",
     "expected": "HTTP 200 — ivan@example.test",
     "actual": "HTTP 200 — ivan@example.test",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "17. Избранное: add",
+    "expected": "HTTP 303",
+    "actual": "HTTP 303",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "17. Избранное после add",
+    "expected": "Без дублей: 1 карточка",
+    "actual": "HTTP 200",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "17. Избранное: add",
+    "expected": "HTTP 303",
+    "actual": "HTTP 303",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "17. Избранное после add",
+    "expected": "Без дублей: 1 карточка",
+    "actual": "HTTP 200",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "17. Избранное: remove",
+    "expected": "HTTP 303",
+    "actual": "HTTP 303",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "17. Избранное после remove",
+    "expected": "Без дублей: 0 карточка",
+    "actual": "HTTP 200",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "17. Неверный CSRF",
+    "expected": "HTTP 403",
+    "actual": "HTTP 403",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "17. Гостевой доступ к избранному",
+    "expected": "HTTP 303",
+    "actual": "HTTP 303",
     "passed": true
   },
   {

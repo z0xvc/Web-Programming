@@ -1,5 +1,6 @@
 <?php
 require_once __DIR__ . '/includes/bootstrap.php';
+requireUser();
 
 if (!isset($_SESSION['saved_news']) || !is_array($_SESSION['saved_news'])) {
     $_SESSION['saved_news'] = [];

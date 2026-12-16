@@ -31,4 +31,4 @@
 
 Задания и макет — курс [aseven77/web_programming_lection_2026](https://github.com/aseven77/web_programming_lection_2026). Структура сдачи и опорные механизмы — [itsv1eds/Web-Programming](https://github.com/itsv1eds/Web-Programming). Подробности в SOURCES.md.
 
-Протоколы реальных HTTP-проверок приведены в отчётах и `verification-results.json`: 130 проверок пройдено. Скриншоты исходников для отчётов сделаны в Visual Studio Code, таблиц — в phpMyAdmin, результатов — в браузере.
+Протоколы реальных HTTP-проверок приведены в отчётах и `verification-results.json`: 133 проверки пройдено. Скриншоты исходников для отчётов сделаны в Visual Studio Code, таблиц — в phpMyAdmin, результатов — в браузере.

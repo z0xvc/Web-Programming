@@ -149,12 +149,14 @@ require __DIR__ . '/includes/header.php';
                 <p class="card-desc"><?= e(shortText($item['content'])) ?></p>
                 <div class="actions">
                     <a href="detail.php?id=<?= (int) $item['id'] ?>">Подробнее</a>
+                    <?php if ($authUser !== null): ?>
                     <form class="inline-form" method="post" action="saved.php">
                         <input type="hidden" name="csrf" value="<?= e(csrfToken()) ?>">
                         <input type="hidden" name="id" value="<?= (int) $item['id'] ?>">
                         <input type="hidden" name="action" value="<?= $isSaved ? 'remove' : 'add' ?>">
                         <button type="submit"><?= $isSaved ? 'Убрать из избранного' : 'Сохранить для чтения' ?></button>
                     </form>
+                    <?php else: ?><a href="login.php">Войти, чтобы сохранить</a><?php endif; ?>
                 </div>
             </article>
         <?php endforeach; ?>

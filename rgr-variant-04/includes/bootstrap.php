@@ -1,6 +1,7 @@
 <?php
 declare(strict_types=1);
 
+session_name('VARIANT04SESSID');
 ini_set('session.use_strict_mode', '1');
 session_set_cookie_params([
     'httponly' => true,
