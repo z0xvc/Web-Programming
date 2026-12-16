@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Новости без перезагрузки</title>
+    <script src="news-app.js" defer></script>
+</head>
+<body>
+<p>Буц Иван Алексеевич · БИ-401 · Лабораторная работа №13</p>
+<main>
+    <h1>Новости без перезагрузки</h1>
+    <p><a href="login.php">Войти</a> · <a href="profile.php">Мой профиль</a> · <a href="admin.php">Управление</a></p>
+    <p>Читать новости могут все. Добавление и удаление доступны администратору. После входа обновите список.</p>
+    <form id="news-form" hidden>
+        <p><label>Заголовок
+            <input name="title" maxlength="255" required>
+        </label></p>
+        <p><label>Текст
+            <textarea name="content" maxlength="10000" rows="4" required></textarea>
+        </label></p>
+        <button type="submit">Добавить</button>
+    </form>
+    <p id="message" role="status" aria-live="polite"></p>
+    <p><label>Фильтр по заголовку
+        <input id="filter" type="search" placeholder="Введите часть заголовка">
+    </label></p>
+    <button id="reload" type="button">Обновить список</button>
+    <p id="counter">Показано новостей: 0</p>
+    <ul id="news-list"></ul>
+</main>
+</body>
+</html>
