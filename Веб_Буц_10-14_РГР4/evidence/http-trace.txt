@@ -1,0 +1,14 @@
+Буц Иван Алексеевич, БИ-401. ЛР10
+Фактический HTTP-протокол локального PHP-сервера
+
+POST /labs/lab10/reading-list.php
+HTTP/1.1 303 See Other
+Location: reading-list.php
+Content-Type: text/html; charset=UTF-8
+
+GET /labs/lab10/reading-list.php
+HTTP/1.1 200 OK
+Content-Type: text/html; charset=UTF-8
+
+Счетчик после перехода: 1
+Повторный GET сохраняет счётчик.

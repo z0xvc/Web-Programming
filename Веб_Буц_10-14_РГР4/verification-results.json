@@ -1,0 +1,933 @@
+[
+  {
+    "group": "10",
+    "action": "Пустой список",
+    "expected": "HTTP 200 — Вы ещё ничего не отложили",
+    "actual": "HTTP 200 — Вы ещё ничего не отложили",
+    "passed": true
+  },
+  {
+    "group": "10",
+    "action": "Первая отметка",
+    "expected": "HTTP 303",
+    "actual": "HTTP 303",
+    "passed": true
+  },
+  {
+    "group": "10",
+    "action": "Первая отметка: счётчик",
+    "expected": "HTTP 200 — Отложено новостей: <strong>1</strong>",
+    "actual": "HTTP 200 — Отложено новостей: <strong>1</strong>",
+    "passed": true
+  },
+  {
+    "group": "10",
+    "action": "Повторное добавление",
+    "expected": "HTTP 303",
+    "actual": "HTTP 303",
+    "passed": true
+  },
+  {
+    "group": "10",
+    "action": "Повторное добавление: счётчик",
+    "expected": "HTTP 200 — Отложено новостей: <strong>1</strong>",
+    "actual": "HTTP 200 — Отложено новостей: <strong>1</strong>",
+    "passed": true
+  },
+  {
+    "group": "10",
+    "action": "Вторая отметка",
+    "expected": "HTTP 303",
+    "actual": "HTTP 303",
+    "passed": true
+  },
+  {
+    "group": "10",
+    "action": "Вторая отметка: счётчик",
+    "expected": "HTTP 200 — Отложено новостей: <strong>2</strong>",
+    "actual": "HTTP 200 — Отложено новостей: <strong>2</strong>",
+    "passed": true
+  },
+  {
+    "group": "10",
+    "action": "Удаление первой отметки",
+    "expected": "HTTP 303",
+    "actual": "HTTP 303",
+    "passed": true
+  },
+  {
+    "group": "10",
+    "action": "Удаление первой отметки: счётчик",
+    "expected": "HTTP 200 — Отложено новостей: <strong>1</strong>",
+    "actual": "HTTP 200 — Отложено новостей: <strong>1</strong>",
+    "passed": true
+  },
+  {
+    "group": "10",
+    "action": "Повторное удаление",
+    "expected": "HTTP 303",
+    "actual": "HTTP 303",
+    "passed": true
+  },
+  {
+    "group": "10",
+    "action": "Повторное удаление: счётчик",
+    "expected": "HTTP 200 — Отложено новостей: <strong>1</strong>",
+    "actual": "HTTP 200 — Отложено новостей: <strong>1</strong>",
+    "passed": true
+  },
+  {
+    "group": "10",
+    "action": "GET-обновление сохраняет выбор",
+    "expected": "HTTP 200 — <strong>1</strong>",
+    "actual": "HTTP 200 — <strong>1</strong>",
+    "passed": true
+  },
+  {
+    "group": "10",
+    "action": "Другая вкладка с теми же cookie",
+    "expected": "HTTP 200 — <strong>1</strong>",
+    "actual": "HTTP 200 — <strong>1</strong>",
+    "passed": true
+  },
+  {
+    "group": "10",
+    "action": "Отдельный браузерный профиль",
+    "expected": "HTTP 200 — <strong>0</strong>",
+    "actual": "HTTP 200 — <strong>0</strong>",
+    "passed": true
+  },
+  {
+    "group": "10",
+    "action": "Независимость выбора второго профиля",
+    "expected": "HTTP 200 — <strong>1</strong>",
+    "actual": "HTTP 200 — <strong>1</strong>",
+    "passed": true
+  },
+  {
+    "group": "10",
+    "action": "GET не добавляет отметку",
+    "expected": "HTTP 200 — <strong>1</strong>",
+    "actual": "HTTP 200 — <strong>1</strong>",
+    "passed": true
+  },
+  {
+    "group": "10",
+    "action": "Подмена id=abc",
+    "expected": "HTTP 422",
+    "actual": "HTTP 422",
+    "passed": true
+  },
+  {
+    "group": "10",
+    "action": "Подмена id=0",
+    "expected": "HTTP 422",
+    "actual": "HTTP 422",
+    "passed": true
+  },
+  {
+    "group": "10",
+    "action": "Подмена id=-5",
+    "expected": "HTTP 422",
+    "actual": "HTTP 422",
+    "passed": true
+  },
+  {
+    "group": "10",
+    "action": "Подмена id=999999",
+    "expected": "HTTP 404",
+    "actual": "HTTP 404",
+    "passed": true
+  },
+  {
+    "group": "10",
+    "action": "Подмена id[]=1",
+    "expected": "HTTP 422",
+    "actual": "HTTP 422",
+    "passed": true
+  },
+  {
+    "group": "10",
+    "action": "Подмена action=unknown",
+    "expected": "HTTP 422",
+    "actual": "HTTP 422",
+    "passed": true
+  },
+  {
+    "group": "10",
+    "action": "Подмена csrf=broken",
+    "expected": "HTTP 403",
+    "actual": "HTTP 403",
+    "passed": true
+  },
+  {
+    "group": "10",
+    "action": "Подмена csrf[]=broken",
+    "expected": "HTTP 403",
+    "actual": "HTTP 403",
+    "passed": true
+  },
+  {
+    "group": "10",
+    "action": "Отсутствующий CSRF",
+    "expected": "HTTP 403",
+    "actual": "HTTP 403",
+    "passed": true
+  },
+  {
+    "group": "10",
+    "action": "Таблица news не изменилась",
+    "expected": "Все 6 строк, заголовки и тексты совпадают",
+    "actual": "HTTP 200",
+    "passed": true
+  },
+  {
+    "group": "11",
+    "action": "Первая регистрация",
+    "expected": "HTTP 303",
+    "actual": "HTTP 303",
+    "passed": true
+  },
+  {
+    "group": "11",
+    "action": "F5 после регистрации",
+    "expected": "Число пользователей не увеличивается",
+    "actual": "HTTP 200",
+    "passed": true
+  },
+  {
+    "group": "11",
+    "action": "Дубликат email",
+    "expected": "HTTP 200 — уже зарегистрирован",
+    "actual": "HTTP 200 — уже зарегистрирован",
+    "passed": true
+  },
+  {
+    "group": "11",
+    "action": "Email в верхнем регистре",
+    "expected": "HTTP 200 — уже зарегистрирован",
+    "actual": "HTTP 200 — уже зарегистрирован",
+    "passed": true
+  },
+  {
+    "group": "11",
+    "action": "Имя из пробелов",
+    "expected": "HTTP 200 — Имя должно",
+    "actual": "HTTP 200 — Имя должно",
+    "passed": true
+  },
+  {
+    "group": "11",
+    "action": "Разные пароли",
+    "expected": "HTTP 200 — не совпадают",
+    "actual": "HTTP 200 — не совпадают",
+    "passed": true
+  },
+  {
+    "group": "11",
+    "action": "Пароль 11 байт",
+    "expected": "HTTP 200 — от 12 до 72",
+    "actual": "HTTP 200 — от 12 до 72",
+    "passed": true
+  },
+  {
+    "group": "11",
+    "action": "Пароль 73 байта",
+    "expected": "HTTP 200 — от 12 до 72",
+    "actual": "HTTP 200 — от 12 до 72",
+    "passed": true
+  },
+  {
+    "group": "11",
+    "action": "Массив email[]",
+    "expected": "HTTP 200 — корректный email",
+    "actual": "HTTP 200 — корректный email",
+    "passed": true
+  },
+  {
+    "group": "11",
+    "action": "HTML в имени при ошибке",
+    "expected": "HTTP 200 — &lt;b&gt;Анна&lt;/b&gt;",
+    "actual": "HTTP 200 — &lt;b&gt;Анна&lt;/b&gt;",
+    "passed": true
+  },
+  {
+    "group": "11",
+    "action": "Нет токена регистрации",
+    "expected": "HTTP 403",
+    "actual": "HTTP 403",
+    "passed": true
+  },
+  {
+    "group": "11",
+    "action": "Подменённая роль admin",
+    "expected": "HTTP 303; роль user",
+    "actual": "HTTP 303",
+    "passed": true
+  },
+  {
+    "group": "11",
+    "action": "Хранится bcrypt-хеш",
+    "expected": "Хеш $2y$, открытого пароля в БД нет",
+    "actual": "HTTP 200",
+    "passed": true
+  },
+  {
+    "group": "12",
+    "action": "Профиль гостя",
+    "expected": "HTTP 303",
+    "actual": "HTTP 303",
+    "passed": true
+  },
+  {
+    "group": "12",
+    "action": "Закрытая памятка гостя",
+    "expected": "HTTP 303",
+    "actual": "HTTP 303",
+    "passed": true
+  },
+  {
+    "group": "12",
+    "action": "Неверный вход: ivan@example.test",
+    "expected": "HTTP 200 — Неверный email или пароль.",
+    "actual": "HTTP 200 — Неверный email или пароль.",
+    "passed": true
+  },
+  {
+    "group": "12",
+    "action": "Неверный вход: unknown@example.test",
+    "expected": "HTTP 200 — Неверный email или пароль.",
+    "actual": "HTTP 200 — Неверный email или пароль.",
+    "passed": true
+  },
+  {
+    "group": "12",
+    "action": "Вход без CSRF",
+    "expected": "HTTP 403",
+    "actual": "HTTP 403",
+    "passed": true
+  },
+  {
+    "group": "12",
+    "action": "Правильный вход",
+    "expected": "HTTP 303",
+    "actual": "HTTP 303",
+    "passed": true
+  },
+  {
+    "group": "12",
+    "action": "Смена идентификатора сессии",
+    "expected": "Идентификатор после входа отличается",
+    "actual": "HTTP 200",
+    "passed": true
+  },
+  {
+    "group": "12",
+    "action": "Профиль после обновления",
+    "expected": "HTTP 200 — Буц Иван Алексеевич",
+    "actual": "HTTP 200 — Буц Иван Алексеевич",
+    "passed": true
+  },
+  {
+    "group": "12",
+    "action": "Профиль в другой вкладке",
+    "expected": "HTTP 200 — ivan@example.test",
+    "actual": "HTTP 200 — ivan@example.test",
+    "passed": true
+  },
+  {
+    "group": "12",
+    "action": "Другой браузер остаётся гостем",
+    "expected": "HTTP 303",
+    "actual": "HTTP 303",
+    "passed": true
+  },
+  {
+    "group": "12",
+    "action": "Чужой user_id игнорируется",
+    "expected": "HTTP 200 — ivan@example.test",
+    "actual": "HTTP 200 — ivan@example.test",
+    "passed": true
+  },
+  {
+    "group": "12",
+    "action": "GET выхода",
+    "expected": "HTTP 405",
+    "actual": "HTTP 405",
+    "passed": true
+  },
+  {
+    "group": "12",
+    "action": "POST выхода без токена",
+    "expected": "HTTP 403",
+    "actual": "HTTP 403",
+    "passed": true
+  },
+  {
+    "group": "12",
+    "action": "Старая форма регистрации после входа",
+    "expected": "HTTP 403",
+    "actual": "HTTP 403",
+    "passed": true
+  },
+  {
+    "group": "12",
+    "action": "Правильный выход",
+    "expected": "HTTP 303",
+    "actual": "HTTP 303",
+    "passed": true
+  },
+  {
+    "group": "12",
+    "action": "Профиль после выхода",
+    "expected": "HTTP 303",
+    "actual": "HTTP 303",
+    "passed": true
+  },
+  {
+    "group": "13",
+    "action": "Гость: GET API",
+    "expected": "HTTP 200",
+    "actual": "HTTP 200",
+    "passed": true
+  },
+  {
+    "group": "13",
+    "action": "Гость: GET профиль",
+    "expected": "HTTP 303",
+    "actual": "HTTP 303",
+    "passed": true
+  },
+  {
+    "group": "13",
+    "action": "Гость: GET admin",
+    "expected": "HTTP 303",
+    "actual": "HTTP 303",
+    "passed": true
+  },
+  {
+    "group": "13",
+    "action": "Гость: POST API без токена",
+    "expected": "HTTP 401",
+    "actual": "HTTP 401",
+    "passed": true
+  },
+  {
+    "group": "13",
+    "action": "Гость: POST admin без токена",
+    "expected": "HTTP 303",
+    "actual": "HTTP 303",
+    "passed": true
+  },
+  {
+    "group": "13",
+    "action": "user: GET API",
+    "expected": "HTTP 200",
+    "actual": "HTTP 200",
+    "passed": true
+  },
+  {
+    "group": "13",
+    "action": "user: GET профиль",
+    "expected": "HTTP 200",
+    "actual": "HTTP 200",
+    "passed": true
+  },
+  {
+    "group": "13",
+    "action": "user: GET admin",
+    "expected": "HTTP 403",
+    "actual": "HTTP 403",
+    "passed": true
+  },
+  {
+    "group": "13",
+    "action": "user: POST API без токена",
+    "expected": "HTTP 403",
+    "actual": "HTTP 403",
+    "passed": true
+  },
+  {
+    "group": "13",
+    "action": "user: POST admin без токена",
+    "expected": "HTTP 403",
+    "actual": "HTTP 403",
+    "passed": true
+  },
+  {
+    "group": "13",
+    "action": "admin: GET API",
+    "expected": "HTTP 200",
+    "actual": "HTTP 200",
+    "passed": true
+  },
+  {
+    "group": "13",
+    "action": "admin: GET профиль",
+    "expected": "HTTP 200",
+    "actual": "HTTP 200",
+    "passed": true
+  },
+  {
+    "group": "13",
+    "action": "admin: GET admin",
+    "expected": "HTTP 200",
+    "actual": "HTTP 200",
+    "passed": true
+  },
+  {
+    "group": "13",
+    "action": "admin: POST API без токена",
+    "expected": "HTTP 403",
+    "actual": "HTTP 403",
+    "passed": true
+  },
+  {
+    "group": "13",
+    "action": "admin: POST admin без токена",
+    "expected": "HTTP 403",
+    "actual": "HTTP 403",
+    "passed": true
+  },
+  {
+    "group": "13",
+    "action": "Администратор: создание через API",
+    "expected": "HTTP 201",
+    "actual": "HTTP 201",
+    "passed": true
+  },
+  {
+    "group": "13",
+    "action": "Администратор: редактирование формы",
+    "expected": "HTTP 303",
+    "actual": "HTTP 303",
+    "passed": true
+  },
+  {
+    "group": "13",
+    "action": "Администратор: удаление через API",
+    "expected": "HTTP 200",
+    "actual": "HTTP 200",
+    "passed": true
+  },
+  {
+    "group": "13",
+    "action": "user не видит ссылку управления",
+    "expected": "Ссылка управления отсутствует",
+    "actual": "HTTP 200",
+    "passed": true
+  },
+  {
+    "group": "13",
+    "action": "admin видит ссылку управления",
+    "expected": "HTTP 200 — href=\"admin.php\"",
+    "actual": "HTTP 200 — href=\"admin.php\"",
+    "passed": true
+  },
+  {
+    "group": "13",
+    "action": "Отзыв роли без нового входа",
+    "expected": "HTTP 403",
+    "actual": "HTTP 403",
+    "passed": true
+  },
+  {
+    "group": "13",
+    "action": "Отзыв роли: старый токен API",
+    "expected": "HTTP 403",
+    "actual": "HTTP 403",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "1. GET главной",
+    "expected": "HTTP 200 — Научные новости",
+    "actual": "HTTP 200 — Научные новости",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "1. CSS",
+    "expected": "200; Content-Type text/css",
+    "actual": "HTTP 200",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "2–4. Главная: 3 карточки, статистика",
+    "expected": "3 карточки; всего 12 записей",
+    "actual": "HTTP 200",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "7. БД: 12 записей и 2 контакта",
+    "expected": "12 новостей; 2 контакта",
+    "actual": "HTTP 200",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "8. detail?id=1",
+    "expected": "HTTP 200",
+    "actual": "HTTP 200",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "8. detail?id=2",
+    "expected": "HTTP 200",
+    "actual": "HTTP 200",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "8. detail?id=999999",
+    "expected": "HTTP 404",
+    "actual": "HTTP 404",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "8. detail?id=abc",
+    "expected": "HTTP 400",
+    "actual": "HTTP 400",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "8. detail?id[]=1",
+    "expected": "HTTP 400",
+    "actual": "HTTP 400",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "8. Буквальный HTML",
+    "expected": "HTTP 200 — &lt;b&gt;Тест&lt;/b&gt;",
+    "actual": "HTTP 200 — &lt;b&gt;Тест&lt;/b&gt;",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "6. JSON API",
+    "expected": "JSON: 12 записей; русский текст",
+    "actual": "HTTP 200",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "14–16. Каталог первая страница",
+    "expected": "HTTP 200; 6 карточек",
+    "actual": "HTTP 200",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "14–16. Каталог page=2",
+    "expected": "HTTP 200; 6 карточек",
+    "actual": "HTTP 200",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "14–16. Каталог page=999",
+    "expected": "HTTP 200; 6 карточек",
+    "actual": "HTTP 200",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "14–16. Каталог q=неттакогослова",
+    "expected": "HTTP 200; 0 карточек",
+    "actual": "HTTP 200",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "14–16. Каталог q=Городской&level=%D0%93%D0%BE%D1%80%D0%BE%D0",
+    "expected": "HTTP 200; 3 карточек",
+    "actual": "HTTP 200",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "14–16. Каталог sort=new",
+    "expected": "HTTP 200; 6 карточек",
+    "actual": "HTTP 200",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "14–16. Каталог sort=old",
+    "expected": "HTTP 200; 6 карточек",
+    "actual": "HTTP 200",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "14–16. Каталог sort=title",
+    "expected": "HTTP 200; 6 карточек",
+    "actual": "HTTP 200",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "14–16. Каталог q[]=1",
+    "expected": "HTTP 400",
+    "actual": "HTTP 400",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "14–16. Каталог q=aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "expected": "HTTP 400",
+    "actual": "HTTP 400",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "14–16. Каталог level[]=1",
+    "expected": "HTTP 400",
+    "actual": "HTTP 400",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "14–16. Каталог level=unknown",
+    "expected": "HTTP 400",
+    "actual": "HTTP 400",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "14–16. Каталог sort=unknown",
+    "expected": "HTTP 400",
+    "actual": "HTTP 400",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "14–16. Каталог page=0",
+    "expected": "HTTP 400",
+    "actual": "HTTP 400",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "14–16. Каталог page[]=1",
+    "expected": "HTTP 400",
+    "actual": "HTTP 400",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "18. Регистрация",
+    "expected": "HTTP 303",
+    "actual": "HTTP 303",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "18. Роль назначена сервером",
+    "expected": "role=user, bcrypt-хеш",
+    "actual": "HTTP 200",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "18. Дубликат",
+    "expected": "HTTP 200 — уже зарегистрирован",
+    "actual": "HTTP 200 — уже зарегистрирован",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "19. Гостевой профиль",
+    "expected": "HTTP 303",
+    "actual": "HTTP 303",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "19. Вход",
+    "expected": "HTTP 303",
+    "actual": "HTTP 303",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "19. Профиль",
+    "expected": "HTTP 200 — ivan@example.test",
+    "actual": "HTTP 200 — ivan@example.test",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "17. Избранное: add",
+    "expected": "HTTP 303",
+    "actual": "HTTP 303",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "17. Избранное после add",
+    "expected": "Без дублей: 1 карточка",
+    "actual": "HTTP 200",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "17. Избранное: add",
+    "expected": "HTTP 303",
+    "actual": "HTTP 303",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "17. Избранное после add",
+    "expected": "Без дублей: 1 карточка",
+    "actual": "HTTP 200",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "17. Избранное: remove",
+    "expected": "HTTP 303",
+    "actual": "HTTP 303",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "17. Избранное после remove",
+    "expected": "Без дублей: 0 карточка",
+    "actual": "HTTP 200",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "17. Неверный CSRF",
+    "expected": "HTTP 403",
+    "actual": "HTTP 403",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "17. Гостевой доступ к избранному",
+    "expected": "HTTP 303",
+    "actual": "HTTP 303",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "20. user: admin",
+    "expected": "HTTP 403",
+    "actual": "HTTP 403",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "20. user: API",
+    "expected": "HTTP 403",
+    "actual": "HTTP 403",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "20. guest: API",
+    "expected": "HTTP 401",
+    "actual": "HTTP 401",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "5. Ошибочный ввод API",
+    "expected": "HTTP 422",
+    "actual": "HTTP 422",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "5. Ошибочный ввод API",
+    "expected": "HTTP 422",
+    "actual": "HTTP 422",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "5. Ошибочный ввод API",
+    "expected": "HTTP 422",
+    "actual": "HTTP 422",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "5. Ошибочный ввод API",
+    "expected": "HTTP 422",
+    "actual": "HTTP 422",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "20. admin без CSRF",
+    "expected": "HTTP 403",
+    "actual": "HTTP 403",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "9,13. Создание через fetch-контракт",
+    "expected": "HTTP 201",
+    "actual": "HTTP 201",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "10. Изменение только уровня",
+    "expected": "303; level=Регион",
+    "actual": "HTTP 303",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "11. GET не удаляет",
+    "expected": "Запись сохранена",
+    "actual": "HTTP 200",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "11. POST удаляет",
+    "expected": "HTTP 303",
+    "actual": "HTTP 303",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "11. Повторное удаление",
+    "expected": "HTTP 404",
+    "actual": "HTTP 404",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "20. Отзыв роли admin",
+    "expected": "HTTP 403",
+    "actual": "HTTP 403",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "19. Выход",
+    "expected": "HTTP 303",
+    "actual": "HTTP 303",
+    "passed": true
+  },
+  {
+    "group": "rgr",
+    "action": "19. Профиль после выхода",
+    "expected": "HTTP 303",
+    "actual": "HTTP 303",
+    "passed": true
+  }
+]

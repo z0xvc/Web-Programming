@@ -1,0 +1,4 @@
+.env
+*.log
+notes-private.txt
+__pycache__/
