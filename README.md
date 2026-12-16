@@ -1,15 +1,9 @@
 # Web-программирование — Буц Иван Алексеевич
 
-БИ-401. Лабораторные работы №10–14 и РГР, вариант 4 «Научные новости».
+БИ-401, вариант 4 «Научные новости».
 
 ## Структура
 
-- `labs/lab10` — сессии и «Прочитать позже».
-- `labs/lab11` — регистрация пользователей.
-- `labs/lab12` — вход, профиль, выход и закрытая памятка.
-- `labs/lab13` — роли, CRUD и защищённое API.
-- `labs/lab14` — две HTML-страницы, протокол Git и bundle полной истории.
-- `reports` — пять отдельных отчётов Word и отчёт РГР.
 - `rgr-variant-04` — итоговый сайт, SQL, план, журнал и заметки к защите.
 - `screenshots` — реальные снимки редактора, браузера и phpMyAdmin.
 - `evidence` — локальные страницы для воспроизведения отрицательных HTTP-проверок.
@@ -29,6 +23,5 @@
 
 ## Источники и проверка
 
-Задания и макет — курс [aseven77/web_programming_lection_2026](https://github.com/aseven77/web_programming_lection_2026). Структура сдачи и опорные механизмы — [itsv1eds/Web-Programming](https://github.com/itsv1eds/Web-Programming). Подробности в SOURCES.md.
-
+Задания и макет — курс [aseven77/web_programming_lection_2026](https://github.com/aseven77/web_programming_lection_2026). 
 Протоколы реальных HTTP-проверок приведены в отчётах и `verification-results.json`: 133 проверки пройдено. Скриншоты исходников для отчётов сделаны в Visual Studio Code, таблиц — в phpMyAdmin, результатов — в браузере.
